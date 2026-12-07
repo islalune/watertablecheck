@@ -484,5 +484,95 @@
     "clicks": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "window": "2026-11-07..2026-12-04",
+  "clicks": 34,
+  "impressions": 602,
+  "ctr": 5.65,
+  "avgPosition": 9.7,
+  "queries": 13,
+  "pagesWithImpressions": 100,
+  "top": [
+   {
+    "q": "bogue homa",
+    "pos": 96,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "bristol water levels",
+    "pos": 6.9,
+    "impr": 9,
+    "clicks": 0
+   },
+   {
+    "q": "dalewood lake",
+    "pos": 93,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "fayette water",
+    "pos": 11,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "grenada lake water level",
+    "pos": 99,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "is the water table high right now",
+    "pos": 5,
+    "impr": 2,
+    "clicks": 0
+   },
+   {
+    "q": "riverside sea level",
+    "pos": 29,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "table monitoring",
+    "pos": 87,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "water aquifer near me",
+    "pos": 12,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "water assessment prince william county",
+    "pos": 83,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "water quality pasco county",
+    "pos": 80,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "water quality testing hays, tx",
+    "pos": 27,
+    "impr": 1,
+    "clicks": 0
+   },
+   {
+    "q": "water table test",
+    "pos": 65.8,
+    "impr": 4,
+    "clicks": 0
+   }
+  ]
  }
 ]
